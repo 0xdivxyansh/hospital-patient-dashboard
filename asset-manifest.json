@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hospital-patient-dashboard/static/css/main.e6c13ad2.css",
+    "main.js": "/hospital-patient-dashboard/static/js/main.7292ee0e.js",
+    "static/js/453.a647db82.chunk.js": "/hospital-patient-dashboard/static/js/453.a647db82.chunk.js",
+    "index.html": "/hospital-patient-dashboard/index.html",
+    "main.e6c13ad2.css.map": "/hospital-patient-dashboard/static/css/main.e6c13ad2.css.map",
+    "main.7292ee0e.js.map": "/hospital-patient-dashboard/static/js/main.7292ee0e.js.map",
+    "453.a647db82.chunk.js.map": "/hospital-patient-dashboard/static/js/453.a647db82.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.7292ee0e.js"
+  ]
+}
